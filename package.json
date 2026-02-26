@@ -1,0 +1,39 @@
+{
+    "name": "satpay",
+    "version": "0.1.0",
+    "description": "Bitcoin L1 payment widget powered by OP_NET — wallet-to-wallet, no third-party processor",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc --noEmit && vite build",
+        "preview": "vite preview",
+        "lint": "eslint src --ext .ts,.tsx",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@btc-vision/bip32": "^7.1.2",
+        "@btc-vision/bitcoin": "^7.0.0-rc.6",
+        "@btc-vision/ecpair": "^4.0.5",
+        "@btc-vision/transaction": "^1.8.0-rc.9",
+        "@btc-vision/walletconnect": "^1.10.3",
+        "opnet": "^1.8.1-rc.15",
+        "react": "^19.2.4",
+        "react-dom": "^19.2.4"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@types/react": "^19.2.14",
+        "@types/react-dom": "^19.2.3",
+        "@vitejs/plugin-react": "^5.1.4",
+        "eslint": "^10.0.2",
+        "typescript": "^5.9.3",
+        "typescript-eslint": "^8.56.1",
+        "vite": "^7.3.1",
+        "vite-plugin-eslint2": "^5.0.5",
+        "vite-plugin-node-polyfills": "^0.25.0"
+    },
+    "overrides": {
+        "@noble/hashes": "2.0.1"
+    }
+}
